@@ -4,6 +4,8 @@ I think I should start a wiki. so here it is
 I can't think of what to say. this app does not have much things that need explaining
 
 this is the code for getting the img and posting it to the server. please improve it
+
+it uses the p5.js lib. `img1` is where the image get stored. it gets displayed in another function, and also posted to the server
 ```javascript
 let num = 1;
 
