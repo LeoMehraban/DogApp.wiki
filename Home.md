@@ -3,7 +3,7 @@ I think I should start a wiki. so here it is
 
 I can't think of what to say. this app does not have much things that need explaining
 
-this is the code for getting the img. please improve it
+this is the code for getting the img and posting it to the server. please improve it
 ```javascript
 let num = 1;
 
